@@ -827,6 +827,32 @@ window.LIBRARY_DATA = {
       "caution": "和第 16 条一周换杯子倒饮品有点像，都是多款选择。若用于胶原蛋白益生菌条装的不同冲泡方式，仍要避开滚烫的咖啡或开水。",
       "extra": null,
       "transcript": null
+    },
+    {
+      "id": "30",
+      "title": "mur.vina Morning routine 托盘短视频",
+      "account": "Эльвина 🫶🏽 • UGC • fashion & beauty influencer",
+      "handle": "mur.vina",
+      "date": "2026-11-10",
+      "dateNote": null,
+      "categories": [
+        "口播与生活场景"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/DfjmzF1suWa/",
+      "media": {
+        "type": "video",
+        "video": "media/30/video.mp4",
+        "poster": "media/30/poster.jpg",
+        "images": []
+      },
+      "caption": "Morning .. 🖤",
+      "captionNote": null,
+      "visual": "约 10 秒。白色床单上放一只深色托盘。先出现 Morning，再变成 Morning routine，然后倒咖啡。后面同一只托盘依次换成 body care、skincare、makeup 和 accessories，每一步只换托盘里的东西，中间一行小字。",
+      "use": "Sherry 2026-12-23：好多 KOL 在发这种 morning routine。可以考虑做成 wellness routine 或 health routine，因为我们不好放其他品类；也可以做成胶原蛋白益生菌条装的酸奶碗 routine。",
+      "caution": "参考里的护肤、彩妆和配饰不是我们的品类，换成我们自己的产品和日常道具。若做成酸奶碗，资料里写过胶原蛋白益生菌条装可以拌进酸奶。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DfjmzF1suWa/ ，并要求存进灵感库。",
+      "transcript": null
     }
   ]
 };
