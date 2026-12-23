@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>参考品牌主页 · VIVI Youth 海外社媒灵感库</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.nav{max-width:1320px;margin:0 auto;padding:18px 28px 0;display:flex;gap:10px;flex-wrap:wrap}
+.nav a{display:inline-block;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 16px;font-size:14px;text-decoration:none}
+.nav a.current{background:var(--ink);color:#fff;border-color:var(--ink)}
+.brands{max-width:1320px;margin:0 auto;padding:22px 28px 60px;display:flex;flex-direction:column;gap:34px}
+.brand{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px}
+.brand-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.brand h2{font-family:var(--serif);font-weight:500;font-size:38px;margin:0;line-height:1.1}
+.brand .handle{color:var(--muted);font-size:15px}
+.brand .why{margin:8px 0 0;max-width:760px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:9px 18px;text-decoration:none;font-size:14px;white-space:nowrap}
+.shot{margin:18px 0 6px;border:1px dashed #d3c7b9;border-radius:12px;padding:16px 18px;color:#5f564f;background:#faf6f0}
+.shot strong{color:var(--ink)}
+.brand h3{font-size:15px;margin:18px 0 10px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.posts a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.posts .c{position:relative;aspect-ratio:4/5;background:#ece5db}
+.posts img{width:100%;height:100%;object-fit:cover;display:block}
+.posts .n{position:absolute;left:8px;top:8px;font-family:var(--serif);font-size:24px;line-height:1;color:#fff;font-weight:600;background:rgba(30,24,20,.62);padding:3px 8px 4px;border-radius:8px}
+.posts .t{padding:8px 10px 10px;font-size:13px;line-height:1.4}
+.posts .t small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.note{color:var(--muted);font-size:13px;margin-top:14px}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="index.html">← 灵感库</a><a href="brands.html" class="current">参考品牌主页</a></nav>
+<header class="top">
+  <div class="eyebrow">VIVI Youth · Reference Brands</div>
+  <h1>参考品牌主页</h1>
+  <p class="sub">收集主要参考品牌的 Instagram 主页。目前重点监测的是 Viome、Arrae 和 Ritual。下面同时列出灵感库里已经存下的这个品牌的帖子，点编号可以回到灵感库看原图和 caption。</p>
+</header>
+
+<main class="brands" id="brands"></main>
+<p class="foot">库内是其他品牌的主页和帖子，只作内部参考：借排版、色调和整体形象，不照搬功效说法，不点名竞品。</p>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var BRANDS = [
+    { name: "Viome", handle: "viome", url: "https://www.instagram.com/viome/",
+      why: "Sherry 2026-12-23：这个账号也你可以参考，个人的感觉就很健康，主要参考他们的图片排版，很好看，也很和谐。" },
+    { name: "Arrae", handle: "arrae", url: "https://www.instagram.com/arrae/",
+      why: "Sherry 之前定的 Instagram 品牌帖视觉参考：Arrae 的高级编辑感、健康与时尚结合的画面和产品存在感。" },
+    { name: "Ritual", handle: "ritual", url: "https://www.instagram.com/ritual/",
+      why: "Sherry 2026-12-23：Ritual 也是我们的重点参考品牌。" }
+  ];
+  var DATA = window.LIBRARY_DATA || { entries: [] };
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function coverOf(e) { var m = e.media || {}; if (m.type === "video") return m.poster || (m.images && m.images[0]) || null; return (m.images && m.images[0]) || null; }
+  var root = document.getElementById("brands");
+  root.innerHTML = BRANDS.map(function (b) {
+    var posts = DATA.entries.filter(function (e) { return (e.handle || "").toLowerCase() === b.handle || (e.relatedBrand || "").toLowerCase() === b.handle; })
+      .sort(function (a, c) { return a.id.localeCompare(c.id); });
+    var grid = posts.length ? posts.map(function (e) {
+      var c = coverOf(e);
+      return '<a href="index.html#' + esc(e.id) + '" title="' + esc(e.title) + '"><div class="c">' + (c ? '<img loading="lazy" src="' + esc(c) + '" alt="' + esc(e.id + " " + e.title) + '">' : "") + '<span class="n">' + esc(e.id) + '</span></div><div class="t">' + esc(e.title) + '<small>' + (e.date ? esc(e.date) : "发布日期未知") + ' · ' + esc((e.categories || [])[0] || "") + '</small></div></a>';
+    }).join("") : '<p class="note">灵感库里还没有存这个品牌的帖子。</p>';
+    return '<section class="brand" id="' + esc(b.handle) + '">' +
+      '<div class="brand-head"><div><h2>' + esc(b.name) + '</h2><div class="handle">@' + esc(b.handle) + ' · <a href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.url) + '</a></div><p class="why">' + esc(b.why) + '</p></div>' +
+      '<a class="btn" href="' + esc(b.url) + '" target="_blank" rel="noopener">打开 Instagram 主页 ↗</a></div>' +
+      '<div class="shot"><strong>主页截图：暂缺。</strong>2026-12-23 在未登录状态下打开这个主页，Instagram 会跳到登录页，所以没有保存主页或九宫格截图。请点上面的链接查看实时主页。</div>' +
+      '<h3>灵感库里已存的 ' + esc(b.name) + ' 帖子（' + posts.length + ' 条）</h3>' +
+      '<div class="posts">' + grid + '</div>' +
+      '<p class="note">这些是单条帖子的封面，按库内编号排列，不是主页九宫格的实际排列。</p>' +
+      '</section>';
+  }).join("");
+})();
+</script>
+</body>
+</html>
