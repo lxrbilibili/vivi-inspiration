@@ -853,6 +853,36 @@ window.LIBRARY_DATA = {
       "caution": "参考里的护肤、彩妆和配饰不是我们的品类，换成我们自己的产品和日常道具。若做成酸奶碗，资料里写过胶原蛋白益生菌条装可以拌进酸奶。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DfjmzF1suWa/ ，并要求存进灵感库。",
       "transcript": null
+    },
+    {
+      "id": "31",
+      "title": "Vital Proteins “All I Want for Christmas” 两页轮播",
+      "account": "Vital Proteins",
+      "handle": "vitalproteins",
+      "date": "2026-12-11",
+      "dateNote": null,
+      "categories": [
+        "圣诞与节日",
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/Dg00PoGkV5E/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/31/slide01.jpg",
+          "media/31/slide02.jpg"
+        ]
+      },
+      "caption": "Chocolates with benefits? Yes please 🙂‍↕️\n \nOur Chocolate Collagen Peptides come with:\n🍫20g of collagen peptides per serving \n🍫Skin, hair, nail + joint support**\n🍫0g of sugar per serving\n\n**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+      "captionNote": null,
+      "visual": "两页轮播。第一页是打开的深色礼盒，里面是做成胶原蛋白罐形状的巧克力，丝绒蝴蝶结，白字 “All I Want for Christmas...”。第二页是一只戴棕色手套、袖口是浅蓝色针织的手，托着巧克力味胶原蛋白罐，背景是一大块巧克力，白字 “...Is Glowing Skin”。两页合起来是一句完整的话。",
+      "use": "Sherry 2026-12-23：这个也可以参考，比较简单的表达这个产品的 benefit，但她用巧克力表达是因为这个产品是巧克力口味的。",
+      "caution": "巧克力造型只因为对方产品是巧克力口味，不要照搬到我们的产品上。借的是两页接成一句、用很短的话点出 benefit 的结构。Glowing Skin 是对方的说法，我们自己的功效表述仍按已核对的资料。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/Dg00PoGkV5E/ 。",
+      "transcript": null
     }
   ]
 };
