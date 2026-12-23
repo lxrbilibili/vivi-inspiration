@@ -7,7 +7,8 @@ window.LIBRARY_DATA = {
     "产品构图与背景",
     "产品动态与卡点",
     "饮品与冲泡",
-    "口播与生活场景"
+    "口播与生活场景",
+    "人物与身体画面"
   ],
   "entries": [
     {
@@ -883,6 +884,572 @@ window.LIBRARY_DATA = {
       "caution": "巧克力造型只因为对方产品是巧克力口味，不要照搬到我们的产品上。借的是两页接成一句、用很短的话点出 benefit 的结构。Glowing Skin 是对方的说法，我们自己的功效表述仍按已核对的资料。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/Dg00PoGkV5E/ 。",
       "transcript": null
+    },
+    {
+      "id": "32",
+      "title": "Feel Goods “The Science Behind” 产品讲解轮播",
+      "account": "Feel Goods",
+      "handle": "feelgoods.co",
+      "date": "2026-06-04",
+      "dateNote": null,
+      "categories": [
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DZJW2esjrtp/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/32/slide01.jpg",
+          "media/32/slide02.jpg",
+          "media/32/slide03.jpg",
+          "media/32/slide04.jpg",
+          "media/32/slide05.jpg"
+        ]
+      },
+      "caption": "If you’ve ever dealt with bloating, irregular digestion, or just felt like your gut needed a reset — you’re not alone. The conversation around gut health has been dominated by basic fiber supplements loaded with sugar and GMO ingredients. Plus, fiber alone only focuses on one part of the issue.\n\nDigestion+ was built to go further. We spent years on the R&D to get this right — combining 4,000mg of organic soluble fiber with probiotics, digestive enzymes, ginger, and lemon balm. Zero sugar. Non-GMO. Third-party tested.\n\nWhether you’re bloated after meals, struggling with irregularity, or looking for a clean fiber upgrade — upgrade your basic fiber supplement to Digestion+ 🌿\n\nNow available on feelgoods.co →\n\n#fiber #guthealth #wellness",
+      "captionNote": null,
+      "visual": "五页产品讲解轮播，竖版 3:4。第一页浅灰底，上方小字 “THE SCIENCE BEHIND”，下面大字产品名 “Digestion+”，绿色罐子斜放在中间，周围是透明水滴和气泡。第二页浅绿底，标题 “Who can this help?”，左边四条箭头清单，右下角放产品罐。第三页浅绿底，多条口味条装斜着散开，左下标题 “The flavors.”，下面用三个色点列出三种口味。第四页上半是 “Meet the heroes.” 和三个成分图标，下半是条装斜放在水果旁边，右下有一张小说明卡。第五页浅绿底，一条产品居中，四周五个图标：NON GMO、GLUTEN FREE、THIRD-PARTY TESTED、REAL FRUIT JUICE、100% VEGAN。",
+      "use": "Sherry 2026-12-23：这个没有 copy link，直接把网址发来。参考这个排版，也是关于产品讲解的。",
+      "caution": "借的是讲解顺序和版式：封面只放一句小标题加产品名，后面按适合谁、口味或形态、核心成分、配方特点分页。不要照搬对方的说法，比如 bloating、irregular digestion、soothe digestion、reduce bloating，也不要写对方包装上的功效。对方产品和 logo 不能出现在我们的画面里。第三页讲口味，我们的产品没有多种口味时不要硬套。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DZJW2esjrtp/ ，并附了封面截图。",
+      "transcript": null
+    },
+    {
+      "id": "33",
+      "title": "THREE Vitalité 静物封面",
+      "account": "THREE | Cellular Absorption Wellness",
+      "handle": "three_international",
+      "date": "2026-10-13",
+      "dateNote": null,
+      "categories": [
+        "产品构图与背景"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/DedCW5Tihjn/",
+      "media": {
+        "type": "video",
+        "video": "media/33/video.mp4",
+        "poster": "media/33/cover.jpg",
+        "images": [
+          "media/33/cover.jpg"
+        ]
+      },
+      "caption": "Let's be honest, nobody's diet is perfect every day 🫣⁠\n⁠\nThat's why this little packet is non-negotiable for me — naturally derived vitamins and minerals, superfood blend, 72 trace minerals, probiotics + omega-3s. What time of day do you take yours? 👇",
+      "captionNote": null,
+      "visual": "封面是静物：浅色石纹台面上放一只白色圆盘，盘里有几粒米色胶囊和一粒琥珀色软胶囊，旁边是一只浅粉色条装袋，字是 Vitalité 和 THREE。后方是一只竖纹玻璃杯，左侧有柔和的窗光和竖条光影。封面上没有字。视频约 5 秒，画面换成白色大理石台面：手打开白色盒子，取出条装，再把胶囊倒在水杯旁，字幕是 “Take my multivitamin with me” 和 “One packet each day helps fill the nutrient gaps in my daily diet”。",
+      "use": "Sherry 2026-12-23：虽然这个视频没评论，但是封面还挺好看的。",
+      "caution": "参考的是封面静物，不是视频内容。借浅色圆盘、柔光、胶囊和条装袋的摆法。对方的粉色袋子和品牌字不能出现在我们的画面里，换成我们自己的真实包装。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DedCW5Tihjn/ 。封面图和视频画面不是同一张。",
+      "transcript": null
+    },
+    {
+      "id": "34",
+      "title": "Her Fantasy Box 益生菌服用时间轮播",
+      "account": "Health",
+      "handle": "herfantasybox",
+      "date": "2025-12-30",
+      "dateNote": null,
+      "categories": [
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DS5cczDEfzY/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/34/slide01.jpg",
+          "media/34/slide02.jpg",
+          "media/34/slide03.jpg",
+          "media/34/slide04.jpg"
+        ]
+      },
+      "caption": "📝 Save this post. It matters. No one ever tells you when to take probiotics. They just tell you to take them.\n\nTiming and consistency matter.\n\n🧫 Healthy Box Probiotic is an advanced, targeted formula:\n\n• Clinically researched probiotic strains to support vaginal, gut, and urinary balance*\n• D-mannose to support urinary tract health*\n• Chaste berry to support hormonal balance and PMS-related comfort*\n• Ginger root to support digestion and reduce bloating*\n\nMost #probiotics stop at gut health.\nThis one was built with total women’s health in mind because everything is connected.",
+      "captionNote": null,
+      "visual": "四页轮播，统一浅紫色底，白色粗体字，胶囊是米色。第一页大字 “Most People Take Probiotics at the WRONG Time.”，上方一粒胶囊，右下是开口玻璃罐里的胶囊。第二页写 “Best time to take probiotics: In the morning, 20–30 minutes before food. On an empty stomach.”，左下玻璃罐，右下产品瓶。第三页标题 “Why?”，下面一句解释空腹时胃酸较低。第四页左侧列出四株菌和各自一句说明，细线连到右侧一粒打开的胶囊，粉末散出，右下角放产品瓶。",
+      "use": "Sherry 2026-12-23：也是参考这排版，也是产品讲解的。",
+      "caution": "借的是同一底色贯穿全组、一页只讲一件事的排版：先抛一个问题，再给答案，再讲原因，最后拆成分。封面 “WRONG” 是纠错口吻，我们不要用惊吓或指责的写法。服用时间、空腹和胃酸的说法，以及 hormonal balance、UTI prevention，都不能直接搬过来。没有营养师核对过的服用时间，不写成我们的稿。对方产品和品牌不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DS5cczDEfzY/ 。",
+      "transcript": null
+    },
+    {
+      "id": "35",
+      "title": "Novomins 草莓味道具象化 AI 视频",
+      "account": "Novomins ®",
+      "handle": "novominsnutrition",
+      "date": "2026-03-11",
+      "dateNote": null,
+      "categories": [
+        "产品动态与卡点"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/DVv_ZpvCJbT/",
+      "media": {
+        "type": "video",
+        "video": "media/35/video.mp4",
+        "poster": "media/35/poster.jpg",
+        "images": []
+      },
+      "caption": "Your daily wellness, in a delicious strawberry gummy 🍓✨ Gut + intimate care sorted.\n\n#WomensHealth #Novomins #BioBalance #IntimateHealth",
+      "captionNote": null,
+      "visual": "约 9.6 秒的粉色实验室风 AI 视频。开头粉色软糖和切开的草莓在空中漂浮、旋转，背景是粉色墙、圆形光斑和玻璃器皿，前景台座上还没有瓶子。大约第 4 秒，产品瓶出现在白色圆形台座上，瓶子转到正面。随后一颗草莓落到瓶盖上，切开的草莓和一粒粉色软糖落在瓶子旁边。画面上没有额外字幕。",
+      "use": "Sherry 2026-12-23：这个是个 AI 视频，也是展示产品的，主要是味道具象化，我们可以是 ingredient 具象化。",
+      "caution": "借的是把一个抽象卖点变成看得见的东西：对方用漂浮的草莓和软糖表现草莓味，我们改成把配方里的成分具象化。成分必须是该产品资料里真实有的，不能为了画面加上没有的原料。对方的瓶子、品牌和粉色软糖不能出现在我们的画面里。包装保持真实原样。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DVv_ZpvCJbT/ 。",
+      "transcript": null
+    },
+    {
+      "id": "36",
+      "title": "Happy V 粉色封面与产品展示短视频",
+      "account": "Happy V",
+      "handle": "myhappyv",
+      "date": "2023-03-09",
+      "dateNote": null,
+      "categories": [
+        "产品构图与背景"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/CplWeYfpP8M/",
+      "media": {
+        "type": "video",
+        "video": "media/36/video.mp4",
+        "poster": "media/36/cover.jpg",
+        "images": [
+          "media/36/cover.jpg"
+        ]
+      },
+      "caption": "Struggling with vaginal infections? Tap the link in bio for the solution 🫶\n\nSay hello to a healthy and happy V(agina) and goodbye to unwanted odors, itching, and pH imbalances 👋\n\nIf you’re struggling with vaginal discharge, odor or any other unwanted symptoms of vaginal infections we know how frustrating it can be. That’s why we created Happy V Prebiotic + Probiotic 😊.\n\nProbiotics and Prebiotics on their own have incredible benefits, but it’s combining this duo together that can lead to even greater results.\n\nNow run don’t walk to our link in bio and add our Prebiotic + Probiotic to 🛒\n\n#HappyV #dietarysupplements #probiotics\n#prebiotic #naturalprobiotics #probioticsupplements\n#prebiotics #prebioticsupport #vaginalhealthmatters\n#probioticsupport #womenshealth #womenswellness #vaginalhealth #vaginalcare #guthealthy #femalehealth #bacterialvaginosis #yeastinfection #urinarytractinfection #réelsexplore",
+      "captionNote": null,
+      "visual": "封面是粉色背景：一只涂着浅蓝色指甲的手捏着一粒白色胶囊，悬在打开的白色产品瓶上方，瓶下是装满胶囊的透明亚克力盒。封面上没有字。视频约 14 秒，画面不是这张封面，而是浅灰台面。开头一只手拿着蓝白瓶子，字幕 “Struggling with chronic vaginal infections?”。接着瓶子躺在水杯旁，字幕列出 benefits。随后手转动瓶子展示成分表，字幕讲 8 种临床研究成分。后面叠出评论截图 “Has helped 100,000+ women find relief”。结尾字幕 “To learn more go to HappyV.com”。",
+      "use": "Sherry 2026-12-23：这个也是纯产品展示的，搭配上字幕，但是没有朗读。",
+      "caution": "封面和视频内容不是同一画面。若参考封面，借的是粉色底、手捏一粒胶囊、产品瓶和透明盒里的胶囊。视频里的感染、异味、瘙痒、BV、酵母感染等说法不能借。对方包装和品牌不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/CplWeYfpP8M/ 。",
+      "transcript": null
+    },
+    {
+      "id": "37",
+      "title": "Pure Form 纯产品展示画面",
+      "account": "nyx ⋆˚𐙚。",
+      "handle": "thenyxreco",
+      "date": "2026-10-16",
+      "dateNote": null,
+      "categories": [
+        "产品构图与背景",
+        "产品动态与卡点"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/Dejtda2ywyN/",
+      "media": {
+        "type": "video",
+        "video": "media/37/video.mp4",
+        "poster": "media/37/poster.jpg",
+        "images": []
+      },
+      "caption": "planning your wellness restock? take a look at this pure form pre+probiotic for gut health ✨\n#probiotics\n#guthealth #gutproblems #probioticsforwomen #pureformpreprobiotic\n\n🛒: https://s.shopee.ph/2BFhJzmV1S\n\n🏷️: Pureform Pre Probiotics, Pureform Philippines, pre and probiotics, probiotics for gut health, prebiotics supplement, gut health supplements, digestive wellness, daily wellness routine, wellness essentials Philippines, healthy habits 2026, affordable supplements Philippines, TikTok wellness finds",
+      "captionNote": null,
+      "visual": "约 10.7 秒，浅灰白背景，柔光。封面是散落的白色胶囊、一只玻璃碗里的胶囊，左边躺着瓶子，上方浅黄字 “Pure Form pre+probiotics”，下面小字 “90 capsules for everyday gut health routine”。视频先特写一堆白色胶囊，标题字叠在上方。接着手把胶囊从瓶口倒出，玻璃碗装满胶囊，旁边是躺着的瓶子，中间有一段左右镜像。然后手指捏着一粒胶囊，手拿着盒子看背面成分表，再打开盒子。随后俯拍瓶口里的胶囊，再回到瓶子和玻璃碗。结尾在白色毛绒垫上摆着盒子和瓶子。画面主要是产品和手，没有口播字幕。",
+      "use": "Sherry 2026-12-23：这个主要是画面参考，也是纯产品展示的。",
+      "caution": "借浅色台面、胶囊特写、倒出、玻璃碗和手部动作这些画面。对方的瓶子、盒子和品牌字不能出现在我们的画面里，换成我们自己的真实包装。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/Dejtda2ywyN/ 。",
+      "transcript": null
+    },
+    {
+      "id": "38",
+      "title": "Lemon8 多种胶囊平铺标注",
+      "account": "lemon8_us_",
+      "handle": "lemon8_us_",
+      "date": null,
+      "dateNote": "公开页面没有给出发布日期。",
+      "categories": [
+        "产品构图与背景"
+      ],
+      "type": "image",
+      "url": "https://www.instagram.com/p/C18hLiUu_CV/",
+      "media": {
+        "type": "image",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/38/image.jpg"
+        ]
+      },
+      "caption": "LET’S TALK VITAMINS & SUPPLEMENTS 💊\nSo along with showing my progress with the 75 Soft challenge I’m going to just show my overall life. Motherhood, self care, shopping finds and anything else I feel like sharing.\nLet’s talk about vitamins!\nFor context I am a 27 year old female (ehhh technically 28 considering my bday is in 9 days.)\nThese are the supplements I take:\n💊 Olly Women’s Multivitamin\n💊 Olly Daily Energy\n💊 Sambucus Elderberry\n💊 NatureMade Vitamin C\n💊 Nature’s Bounty Magnesium\n💊 Love Wellness Healthy V Vitamin\n💊 VH Essentials Probiotics with Prebiotics & Cranberry\n💊 NatureMade Fish Oil\n💊 NatureWise Vitamin D3\n💊 NatureMade Super B\nI’d love to know what my vitamin/supp girlies are taking!!\n#lemon8diary\n#vitamins\n#vitaminsforwomen\n#vitaminsandsupplements\n#supplements\n#supplementsthatwork\n#lemon8us\n#lemon8",
+      "captionNote": null,
+      "visual": "一张俯拍平铺图，浅灰台面，柔和阴影。不同颜色和形状的胶囊、软糖分散摆开，每一组旁边用细白线和白点标出名称：Women’s Multi、Daily Energy、Elderberry、Vitamin C、Magnesium、Healthy V、Probiotics with Prebiotics & Cranberry、Fish Oil、Vitamin D3、Super B。左下角有 lemon8 和 @brittanayviolet。画面里没有瓶子。",
+      "use": "Sherry 2026-12-23：这个适合放多产品，不同的胶囊，不同的 benefit。",
+      "caution": "借的是多组不同胶囊平铺、每组用细线标一个名称的排版。图上写的是产品名，不是完整的 benefit 句子。我们若改成不同产品、不同买点，买点必须来自已核对的资料。图里的其他品牌名称和 lemon8 水印不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/C18hLiUu_CV/ 。",
+      "transcript": null
+    },
+    {
+      "id": "39",
+      "title": "Viome 绿色渐变背景手捏胶囊单图",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-12-18",
+      "dateNote": "这条是单图，yt-dlp 取不到发布日期。日期按帖子编号（媒体 ID）里的时间戳推算，推出的日期和另外五条有 yt-dlp 日期的 Viome 帖子完全一致。",
+      "categories": [
+        "产品构图与背景"
+      ],
+      "type": "image",
+      "url": "https://www.instagram.com/p/DhGQU_JFAAE/",
+      "media": {
+        "type": "image",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/39/image.jpg"
+        ]
+      },
+      "caption": "Your Viome supplement formula is anything but ordinary, and here's why:\n\n1️⃣ Built from your biology, not a bestseller list.\nYour health scores decide which ingredients go in and how much of each, so you get what your body needs right now and nothing it doesn't.*\n\n2️⃣ Clean by default.\nVegetarian, non-GMO, allergen-free. No synthetic fillers. No artificial colors.\n\n3️⃣ Hand-picked, with the receipts.\nOur scientists choose from 200+ ingredients based on your health scores. In your app, every ingredient comes with a description and the clinical study references behind why it was chosen for you, plus the whole-food equivalent for each dose.\n\n4️⃣ Tested, then tested again.\nEvery ingredient goes through in-house and third-party lab testing, including identity, purity, and microbiological checks. If one misses the standard, it's out. Each lot is analyzed for identity, purity, and strength too.\n\n5️⃣ Made to keep up with you.\nRetest and your formula updates with your new results. Your probiotic blend is built to survive stomach acid and doesn't need a fridge.\n\nThere's nothing ordinary about your formula, because there's nothing ordinary about you.\n\nGet yours with the Viome Full Body Intelligence™ Test. Link in bio 🤍\n\n#CleanSupplements #PersonalizedSupplements #HolisticHealth #GutHealth #FunctionalNutrition",
+      "captionNote": "caption 取自帖子的公开 embed 页面。",
+      "visual": "单图。背景是从左上浅青绿到右下深绿的柔和渐变，带一点模糊的光影。顶部居中是细小的白色字距拉开的 VIOME 标志。上半部是三行白色大字 “Your supplement formula is anything but ordinary.”，最后一个词 ordinary 用斜体衬线字。下半部是一只手的特写，拇指和食指捏着一粒深绿色胶囊，背景大面积留白。",
+      "use": "Sherry 2026-12-23：比较简单的。",
+      "caution": "借的是简洁排版：一种渐变底色、顶部小标志、一句大标题、一个手捏胶囊的动作，没有多余元素。caption 讲的是 Viome 按检测结果定制配方、200+ 成分、实验室检测等内容，属于对方业务，不能借。对方的 VIOME 标志和绿色胶囊造型不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来 Viome 账号 https://www.instagram.com/viome/ ，并说这个账号感觉很健康，主要参考图片排版。这条是她举例的「比较简单的」。",
+      "transcript": null
+    },
+    {
+      "id": "40",
+      "title": "Viome 食物过敏与敏感 猕猴桃封面轮播",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-11-21",
+      "dateNote": null,
+      "categories": [
+        "轮播结构",
+        "产品构图与背景"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DgA1RidiAxC/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/40/slide01.jpg",
+          "media/40/slide02.jpg",
+          "media/40/slide03.jpg",
+          "media/40/slide04.jpg",
+          "media/40/slide05.jpg"
+        ]
+      },
+      "caption": "Two people can eat the exact same food and have two completely different immune responses.\n\nOne breaks out in hives within minutes. That’s an allergy. It is a fast, loud immune response, and you usually know exactly what caused it.\n\nThe other can leave you feeling fine at lunch but foggy by dinner. That’s a sensitivity. It is a slower response that can take hours or even days to surface.\n\nTiming is the clue.\n💨 Fast reactions are easy to trace.\n🐢 Slow ones are why people spend years blaming the wrong meal.\n\nSo why would you only test for one?\n\nStop guessing. Know which foods your immune system reacts to. 100+ foods, allergy and sensitivity, from our own lab and reviewed by a physician.\n\nSwipe for what separates the two. Then tell us which foods you have been suspicious of.\n\nNot a diagnosis. A food that is not flagged has not been cleared as safe. If you have a known or suspected severe food allergy, see an allergist. Anaphylaxis is a medical emergency.\n\nVisit the link in bio to learn more!\n\n#foodsensitivity #foodallergy #foodasmedicine #foodscience #foodasinformation",
+      "captionNote": null,
+      "visual": "五页轮播。第一页是切开的猕猴桃特写，白字 “Not all food reactions are the same.”，上方和下方各有一条半透明的 Sensitivity 刻度条，分别停在 Low 和 High。第二页是蜂巢和蜂蜜，中间一张白色圆角卡片，斜体衬线标题 “Food Allergy”，下面分 MEASURED BY、SYMPTOMS、TIMING 三项。第三页是深绿色南瓜顶部特写，同样的卡片版式，标题 “Food Sensitivity”。第四页是橙黄色果肉纹理，白字 “The timing can be the clue”，下面两张小白卡分别写 ALLERGY Faster 和 SENSITIVITY Slower，底部一行小字。第五页是米色布纹背景，左上大标题 “So why test for just one?”，右边是浅绿色的 Viome 检测盒，旁边一张小白卡写 “TWO TESTS IN ONE”，下半部两个白色圆角标签和一个收尾句。",
+      "use": "Sherry 2026-12-23：ingredient 主导的。",
+      "caution": "借的是 ingredient / 食材主导的画面：每一页用一种食材的大幅特写做底，配同一款白色信息卡，整组颜色从绿、金黄到米白，很和谐。第二、三页信息卡的标题、小标题、分项结构可以参考。内容是食物过敏和敏感检测，过敏症状、检测结论和 “why test for just one” 这类说法不能借。对方的检测盒和标志不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来 Viome 账号，并举例这条是 ingredient 主导的。",
+      "transcript": null
+    },
+    {
+      "id": "41",
+      "title": "Viome 食物检测对比 绿叶封面轮播",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-11-24",
+      "dateNote": null,
+      "categories": [
+        "轮播结构",
+        "产品构图与背景"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DgIj-ujlY6m/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/41/slide01.jpg",
+          "media/41/slide02.jpg",
+          "media/41/slide03.jpg",
+          "media/41/slide04.jpg",
+          "media/41/slide05.jpg"
+        ]
+      },
+      "caption": "There is a specific kind of exhaustion that comes from knowing your body is reacting to something, but never being able to pinpoint what it is. \n\nYou cut out dairy, but you still feel off. You swap to almond milk, but the occasional bloating stays.\n\nThe problem is not your instincts. The problem is that most food reactivity tests only ask half the question.\n\nA test that measures IgE antibodies for allergies alone will miss the delayed sensitivities that show up hours later.\n\nA test that measures IgG antibodies for sensitivities alone says nothing about immediate allergic responses.\n\nIf your body can react through two different immune pathways, analyzing only one path leaves room for doubt.\n\nStop guessing. Know which foods your immune system reacts to.\n\n💚 We test 100+ foods, allergy and sensitivity, from a single finger prick, processed in our own CLIA-certified lab and reviewed by a physician.\n\nSwipe through to see where single-method tests leave gaps, and tell us in the comments: what food has you guessing lately?\n\nNot a diagnosis. A food that is not flagged has not been cleared as safe. If you have a known or suspected severe food allergy, see an allergist. Anaphylaxis is a medical emergency.\n\n#foodallergy #foodsensitivity #foodasmedicine #foodismedicine #guthealth",
+      "captionNote": null,
+      "visual": "五页轮播。第一页左右对半：左边是浅绿色果肉切片，右边是深绿色液体纹理，白字 “Most food reactivity tests give you one answer.”，下面 “Viome Food Allergy & Sensitivity gives you two.”，其中 one 和 two 是斜体。第二页是浅色盘子里切开的桃子，暖色阴影，中间白色圆角卡片 “Sensitivity-Only Tests”，分 WHAT THEY DO 和一句短结论。第三页是黄绿色切片特写，同样卡片版式 “Allergy-Only Tests”。第四页是白色蘑菇的菌褶特写，卡片 “Hair-Based Food Tests”。第五页是米色背景，左上产品名和说明，右边浅绿色 Viome 检测盒，左边一张小白卡，下方铺一块鼠尾草绿布、一杯白色粉末饮品、花生和坚果。",
+      "use": "Sherry 2026-12-23：ingredient 主导的。",
+      "caution": "借的是同一种食材特写加白色信息卡的排版，以及最后一页用产品盒加自然道具的收尾。中间三页是在拿别的检测方式做对比，我们不点名竞品，也不做没有依据的对比，这种对比结构不能借。过敏、敏感检测的说法不能借。对方的检测盒和标志不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来 Viome 账号，并举例这条是 ingredient 主导的。",
+      "transcript": null
+    },
+    {
+      "id": "42",
+      "title": "Viome 绿色运动装腹部特写单图",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-09-19",
+      "dateNote": "这条是单图，yt-dlp 取不到发布日期。日期按帖子编号（媒体 ID）里的时间戳推算，推出的日期和另外五条有 yt-dlp 日期的 Viome 帖子完全一致。",
+      "categories": [
+        "人物与身体画面"
+      ],
+      "type": "image",
+      "url": "https://www.instagram.com/p/Ddem3jbmNre/",
+      "media": {
+        "type": "image",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/42/image.jpg"
+        ]
+      },
+      "caption": "61% of adults dealt with a GI symptom in the last 7 days. \n\nMost of us bury it, ignore it, or accept it as \"just how my stomach is.\"\n\nWe’ve been conditioned to treat occasional digestive issues like an awkward secret instead of a biological signal.\n\nThe reality? Your gut isn't static. It shifts daily with food, stress, and sleep. \n\nThere is no universal “normal.” \n\nThere is only your biology, and right now, most wellness advice is just guessing at what it needs.\n\nStop normalizing discomfort. \n\nThe Viome Gut Intelligence Test™ analyzes active microbial RNA to reveal what your gut is actually doing and translates raw biological data into a precise, personal food list built exclusively for you.\n\nYour gut is speaking. Time to actually listen.\n\nSource: Almario et al., The American Journal of Gastroenterology, 2018 (nationally representative survey of 71,812 Americans).\n\n#guthealth #gutmicrobiome #guthealthmatters",
+      "captionNote": "caption 取自帖子的公开 embed 页面。",
+      "visual": "单图。一位女性的身体局部，从抬起的双臂到大腿，穿深绿色运动背心和高腰运动裤，背景是灰色水泥墙和自然光影。腹部中间画了一个白色虚线圆，圆边上有一个白色小圆点加感叹号。上方白色大字 “61% of us had a gut symptom this week.”，下方白色大字 “Why are we pretending everything is fine?”。",
+      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。",
+      "caution": "借的是身体画面的构图：同一色系的运动装、自然光、一处虚线标记。画面上的肠道症状统计和 “pretending everything is fine” 的反问属于症状和焦虑式口吻，不能借。caption 里的肠道检测说法也不能借。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/Ddem3jbmNre/ 。",
+      "transcript": null
+    },
+    {
+      "id": "43",
+      "title": "Viome 益生菌存活 荧光绿运动装封面轮播",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-09-15",
+      "dateNote": null,
+      "categories": [
+        "人物与身体画面",
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DdUXBzRlUdT/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/43/slide01.jpg",
+          "media/43/slide02.jpg",
+          "media/43/slide03.jpg",
+          "media/43/slide04.jpg",
+          "media/43/slide05.jpg"
+        ]
+      },
+      "caption": "Most supplement companies *LOVE* talking about billions of CFUs on the label.\n\nWhat they don't talk about is how many actually make it to your gut.\n\nStomach acid and digestive enzymes are designed to break things down. That means most conventional probiotics are destroyed before they ever reach your lower digestive tract.\n\nSo the question was never just what's in the capsule. It's whether anything inside actually survives long enough to work.\n\nThat’s why we formulated Advanced TriSynbiotic™ around survival.\n\nUsing DuoCap® technology, our dual-chamber system shields sensitive ingredients through the stomach, delivering them up to 46X more effectively than conventional capsules and targeted for release in both the small and large intestine.*²\n\nThree probiotics. One postbiotic. Steady butyrate.\n\nMade for arrival.\n\nStop paying for probiotics that don't survive the trip.\n\nLink in bio to see how Advanced TriSynbiotic™ reaches where your gut needs it most.\n\n#supplement #guthealth #probiotics #microbiome",
+      "captionNote": null,
+      "visual": "五页轮播。第一页是穿荧光绿罗纹运动装的身体局部，手臂和腰部，白字 “Your stomach isn't gentle. It's a furnace.”，下面 “Acid and digestive enzymes are built to break things down, probiotics included.”。第二页是一个人躺着，穿橄榄绿裤子，手放在身上，大字 “1%”，下面一句研究结论，底部一行很小的文献来源。第三页是浅绿色流动布料的抽象特写，白字 “So it's not just what's in the capsule. It's whether it can survive the journey.”。第四页是一只摊开的手掌托着两粒绿色胶囊，旁边另一只手拿着白色 Viome 瓶子，左下白字讲产品和 46X，底部小字文献。第五页是薄荷绿渐变背景，左上产品名和 “3 probiotics + 1 postbiotic + butyrate”，右下两根手指捏着一粒透明外壳里的绿色胶囊。",
+      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。",
+      "caution": "借的是身体和布料画面的色调统一，以及最后一页干净的产品胶囊特写。内容讲胃酸破坏益生菌、存活率和 46X，还有 “Stop paying for probiotics that don't survive the trip” 这类贬低其他产品的说法，都不能借。对方的瓶子和标志不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DdUXBzRlUdT/ 。",
+      "transcript": null
+    },
+    {
+      "id": "44",
+      "title": "Viome 蓝天伸展女性封面轮播",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-09-10",
+      "dateNote": null,
+      "categories": [
+        "人物与身体画面",
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DdHHYOWFbmm/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/44/slide01.jpg",
+          "media/44/slide02.jpg",
+          "media/44/slide03.jpg",
+          "media/44/slide04.jpg"
+        ]
+      },
+      "caption": "You’re told that feeling constantly tired in your 30s, 40s, and 50s is normal.\n\nBut fatigue isn't a flaw or an unavoidable consequence of getting older. It's a signal from your cells.\n\nMicroscopic powerhouses in your cells called mitochondria make the energy that fuels everything you do. \n\nResearch shows that, on average, their output drops by roughly 8% every 10 years. \n\nBut population averages don't dictate your personal trajectory.\n\nHow your mitochondria behave is influenced by your diet, lifestyle, and environment. When you change the biological inputs, you change the cellular outcome.\n\nSo caring for your cellular health isn't about chasing youth.\nRather, it's an act of respect for the biology carrying you through life.\n\nSource: Short et al., PNAS, 2005\nThese statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#guthealth #aging #longevity #mitochondria #cellularhealth",
+      "captionNote": null,
+      "visual": "四页轮播。第一页是一位灰金色短发的中年女性，穿深绿色运动背心，在蓝天下闭眼伸展双臂，白字 “Your daily energy isn't a personality trait.”，下方 “It's a sign from your cells.”。第二页是俯拍的绿色田野和水面，左上一块半透明白色文字框，讲线粒体能量每十年下降约 8%。第三页是俯拍的绿色草地、小路和骑自行车的人，右边半透明文字框。第四页是一位长发、带灰发的女性，穿米白色亚麻衬衫和长裤，在户外山景前微笑伸展，中间一块半透明白框 “Aging doesn't demand you settle for less.” 和一段说明。",
+      "use": "Sherry 2026-12-23：以人物为主导的。",
+      "caution": "借的是人物主导的画面：户外自然光、人物状态放松、文字放在留白处或半透明框里，人物年龄段更成熟。内容讲疲劳、衰老和线粒体，疲劳相关说法不能借。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DdHHYOWFbmm/ ，并归为以人物为主导。",
+      "transcript": null
+    },
+    {
+      "id": "45",
+      "title": "Viome 微笑女性拿胶囊封面 FAQ 轮播",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-08-27",
+      "dateNote": null,
+      "categories": [
+        "人物与身体画面",
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DcjEKiKG1PS/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/45/slide01.jpg",
+          "media/45/slide02.jpg",
+          "media/45/slide03.jpg",
+          "media/45/slide04.jpg",
+          "media/45/slide05.jpg",
+          "media/45/slide06.jpg"
+        ]
+      },
+      "caption": "We'd rather you understand what you're taking than just trust the label.",
+      "captionNote": null,
+      "visual": "六页轮播。第一页是一位卷发、有雀斑的女性微笑着把一粒绿色胶囊送到嘴边，浅米色背景，下方白字 “Before you buy another probiotic...” 和 “Read this first →”。第二页是深绿色液体和气泡的特写，左边一块半透明灰框 “OTHER GUT SUPPLEMENTS”，右边白色卡片 “OUR APPROACH”，下方一条细线和一个透明圆环，白字 “More ingredients isn't the point. The right ones are.”。第三页是蓝天白云下一位女性侧身伸展，穿白色运动背心，左上小标签 “BASIC FAQ” 和标题 “Who is it for?”，身体周围四个白色圆角标签用细线连起来。第四页是暖色背景前一只手捏着绿色胶囊，左边标题和四条白色圆角信息条，每条左边成分、右边一句短说明。第五页是暖色室内，一只手捏着胶囊，左上 “BASIC FAQ” 和标题 “Can I take it with my other Viome products?”，下面几段回答。第六页是白色背景，中间一粒放大的透明外壳绿色胶囊，上方深绿字 “One capsule. One stronger foundation.*”，下方产品名和一句收尾。",
+      "use": "Sherry 2026-12-23：以人物为主导的。",
+      "caution": "借的是人物封面加 FAQ 式内页的结构，以及最后一页白底单粒胶囊的干净收尾。第二页是和其他肠道补充剂做对比，我们不点名、不暗示竞品，这种对比不能借。第四页写的是对方的成分和功效，成分条旁边的功效说明不能照搬。第五页讲叠服，我们的叠服说法没有核对前不写。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DcjEKiKG1PS/ ，并归为以人物为主导。",
+      "transcript": null
+    },
+    {
+      "id": "46",
+      "title": "Viome 手指捏透明胶囊单图",
+      "account": "Viome",
+      "handle": "viome",
+      "date": "2026-08-05",
+      "dateNote": "这条是单图，yt-dlp 取不到发布日期。日期按帖子编号（媒体 ID）里的时间戳推算，推出的日期和另外五条有 yt-dlp 日期的 Viome 帖子完全一致。",
+      "categories": [
+        "产品构图与背景"
+      ],
+      "type": "image",
+      "url": "https://www.instagram.com/p/DbqamA0jC80/",
+      "media": {
+        "type": "image",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/46/image.jpg"
+        ]
+      },
+      "caption": "Every year there's a new \"must-have\" ingredient for gut health.\n\nOne year it's probiotics.\n\nThe next it's butyrate.\n\nThen Akkermansia.\n\nWe took a different approach.\n\nInstead of starting with ingredients, we started with data.\n\nAfter sequencing more than one million human microbiomes, we asked a different question:\n\nWhat does almost every gut need to function well?\n\nThen we built the formula around the answer.\n\nEvery ingredient earned its place.\n\nNothing is here just because it sounds nice.\n\nMeet Advanced TriSynbiotic™.\n\nBuilt from what one million microbiomes taught us.\n\nStart with the foundation one million microbiomes helped build. Link in bio.\n\n#microbiome #probiotic #supplements",
+      "captionNote": "caption 取自帖子的公开 embed 页面。",
+      "visual": "单图。暖色、虚化的自然背景。上方一根手指压住、下方拇指托住一粒竖着的透明外壳胶囊，里面是深绿色内容物。下半部白色大字 “Most supplements start with an ingredient.”，下面一行较小的白字 “We started with”，再下面斜体衬线字 “one million microbiomes.”。",
+      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。",
+      "caution": "借的是手指捏一粒胶囊的特写、暖色虚化背景，以及两行大小不同、最后一词用斜体的文字排版。caption 里 “one million microbiomes” 是对方的数据说法，不能借。对方的胶囊外观不能照搬。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DbqamA0jC80/ 。",
+      "transcript": null
+    },
+    {
+      "id": "47",
+      "title": "AG1 研究结果轮播",
+      "account": "AG1",
+      "handle": "drinkag1",
+      "date": "2026-04-04",
+      "dateNote": null,
+      "categories": [
+        "轮播结构"
+      ],
+      "type": "carousel",
+      "url": "https://www.instagram.com/p/DWtRJbMFKVU/",
+      "media": {
+        "type": "carousel",
+        "video": null,
+        "poster": null,
+        "images": [
+          "media/47/slide01.jpg",
+          "media/47/slide02.jpg",
+          "media/47/slide03.jpg",
+          "media/47/slide04.jpg"
+        ]
+      },
+      "caption": "Trusted & Verified. Four times over.\n\nWe know AG1 works—since 2010, we’ve heard from millions of customers about how AG1 has impacted their health and lives—but we are invested in raising the standard of research to clinically show that our formula works.\n\nHere are the stats. \n\nVisit the link in bio to dive deeper.",
+      "captionNote": null,
+      "visual": "四页轮播。第一页是深绿色饮品的近景，杯口有白色泡沫和模糊的搅拌痕迹，白色大字 “Does AG1 actually work?”，下面小字 “A LOOK AT THE RESEARCH →”。第二页左半是米白底，深绿色字说明多项随机、安慰剂对照临床试验，下面三条箭头列出结果；右半是绿色饮品特写，底部露出很大的白色字母。第三页米白底，大号 “87%”，旁边说明临床试验里的营养缺口，下方两个线描人形对比 71% 和 94%。第四页米白底，大号 “10x”，下方一个圆形分成左右两半，左边 CONTROL 点很少，右边 AG1 布满绿色圆点，底部是菌种图例和小字研究说明。",
+      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。",
+      "caution": "可以借的是研究结果轮播的排版：封面一句问题，后面用大数字、简单对比图和留白来讲。AG1 的临床数字、研究结论和品牌不能搬到我们的帖子。没有我们自己核对过的研究，不要写临床试验或倍数结果。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/p/DWtRJbMFKVU/ 。",
+      "transcript": null
+    },
+    {
+      "id": "48",
+      "title": "O Positiv FLO 新品介绍短视频",
+      "account": "O Positiv",
+      "handle": "opositiv",
+      "date": "2025-01-06",
+      "dateNote": null,
+      "categories": [
+        "产品动态与卡点",
+        "饮品与冲泡"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/DEfmAWAynUP/",
+      "media": {
+        "type": "video",
+        "video": "media/48/video.mp4",
+        "poster": "media/48/poster.jpg",
+        "images": [
+          "media/48/poster.jpg"
+        ]
+      },
+      "caption": "BALANCE FROM WITHIN: Introducing FLO Endocrine Superfood Powder—the first daily drink specifically formulated to support women’s hormonal health needs 🌟 \n\nPacked with maca, rhodiola, artichoke extract, selenium, iodine, and probiotics, FLO Endocrine supports: \n✨ Hormone Balance* \n✨ Weight Management*\n✨ Energy Levels*\n✨ Liver Detoxification* \n✨ Gut Microbiome Health* \n✨ Healthy Stress Response* \n\nReady to feel your best every day? 🫶🏼 SHOP NOW at opositiv.com or find us in Target stores nationwide 💌 link in bio\n\n#hormonehealth #hormonebalance #opositiv #womenshealth #opositivhealth",
+      "captionNote": null,
+      "visual": "约 15 秒竖屏。开头是白底上三罐红色 FLO 罐子叠放，上方深灰字 “Introducing FLO Endocrine Superfood Powder”。随后是一杯粉色饮品，杯壁有水珠，字幕 “formulated to support women's endocrine health”。接着是深褐色液体特写，字幕 “with science-backed ingredients for:”，再切到粉色粉末表面，依次出现 energy、weight management、stress、gut microbiome 等字。然后粉色饮品特写，字幕 “the glow-up your hormones have been waiting for”。结尾回到红色罐子，最后是白底上的 O Positiv Health 字标。",
+      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。",
+      "caution": "可以借的是新品介绍的画面顺序：产品罐子、冲好的饮品、粉末质感，再用短字幕带出产品。激素平衡、体重管理、肝脏排毒这类说法不能借。对方的红色罐子和品牌字不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DEfmAWAynUP/ 。",
+      "transcript": null
+    },
+    {
+      "id": "49",
+      "title": "Ritual 一粒胶囊标出三种成分",
+      "account": "Ritual",
+      "handle": "ritual",
+      "date": "2022-05-05",
+      "dateNote": null,
+      "categories": [
+        "产品动态与卡点"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/CdL_wk2D9wq/",
+      "media": {
+        "type": "video",
+        "video": "media/49/video.mp4",
+        "poster": "media/49/cover.jpg",
+        "images": [
+          "media/49/cover.jpg"
+        ]
+      },
+      "caption": "Does your probiotic include a pre + postbiotic 🤔\n\nSynbiotic+ has all three in one daily capsule for streamlined gut support.* It also features two of the most studied probiotic strains in the world ( BB-12® and LGG®) proven to help support gut health, digestive health, and immune health.*\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#guthealth #gutsupport #probiotic #probiotics #prebiotics #postbiotic #ritual",
+      "captionNote": null,
+      "visual": "约 16.8 秒竖屏。封面是一只手捏着一粒透明胶囊，胶囊里能看到粉末。上方白色标签写 “Synbiotic+ has all three, in one daily capsule”，胶囊右侧用黄色手绘箭头分别指向 prebiotic、probiotic、postbiotic。视频开头是手拿着浅色瓶子，黄色字幕 “Does your probiotic include a pre + postbiotic?”。接着是封面那一幕。中间有一段圆形画框里的女性对着镜头，字幕 “for streamlined gut support”。然后手拿瓶子，字幕 “with 2 of the most studied probiotic strains in the world”，并标出 BB-12 和 LGG。结尾是掌心里的透明胶囊特写，列出 Gut health、Digestive health、Immune health。",
+      "use": "Sherry 2026-12-23：这个比较是我想要的感觉，除了露脸没法实现。",
+      "caution": "可以借的是用一粒胶囊特写，再用箭头把里面的成分分开标出来。对方写的是益生元、益生菌和后生元三种。我们的胶原蛋白益生菌条装包装写 7 strains，已核对的是菊粉加 6 个益生菌株，不能照搬三种成分的说法。免疫健康等功效也不能直接搬。对方瓶子和品牌字不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/CdL_wk2D9wq/ 。",
+      "transcript": null
+    },
+    {
+      "id": "50",
+      "title": "Ritual 围绝经期产品封面静物",
+      "account": "Andrea Alexander, MD, FACOG",
+      "handle": "paging.dr.dre",
+      "date": "2026-12-08",
+      "dateNote": null,
+      "categories": [
+        "产品构图与背景"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/DgtLVZeyYCA/",
+      "media": {
+        "type": "video",
+        "video": "media/50/video.mp4",
+        "poster": "media/50/cover.jpg",
+        "images": [
+          "media/50/cover.jpg"
+        ]
+      },
+      "caption": "Listen… perimenopause is REAL! And it’s time brands start releasing high quality researched products! Shout out to @ritual for spearheading this movement! Check out their Perimenopause Health supplement for Hormone Balance Support!* #RitualPartner\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+      "captionNote": null,
+      "visual": "封面是一张斜放的静物，和视频开头不是同一画面。透明瓶子斜躺在浅色石纹台面上，瓶盖放在左上方，几粒透明胶囊从瓶口散出来。瓶子压在一块深色大理石上。光线从侧面进来，投下清楚的条状阴影，整体偏暗，没有文字。瓶身能看到 Ritual、Perimenopause Health。视频约 152 秒，是一位女性在浴室里对着镜头讲解，画面上有 #RitualPartner 和免责说明。",
+      "use": "Sherry 2026-12-23：这个重点参考封面。",
+      "caution": "参考的是封面静物：斜放的透明瓶、散落的胶囊、石材台面和条状光影。视频本身是露脸口播，不是这次要参考的部分。文案里的 perimenopause 和 hormone balance 不能借到我们的帖子。对方瓶子和品牌字不能出现在我们的画面里。",
+      "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DgtLVZeyYCA/ 。这是合作帖，账号是 paging.dr.dre，内容提到 Ritual。封面和视频第一帧不同。",
+      "transcript": null,
+      "relatedBrand": "ritual"
     }
   ]
 };
