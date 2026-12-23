@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>VIVI Youth 海外社媒灵感库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="eyebrow">VIVI Youth · Social Inspiration</div>
+  <h1>海外社媒灵感库</h1>
+  <p class="sub">每条都能直接看下载好的视频或图片，并写有编号、账号、发布日期和原帖 caption。想用哪一条，直接说编号就行，例如「用 08」。</p>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="filters" id="filters"></div>
+    <input class="search" id="search" type="search" placeholder="搜索编号、标题、账号或 caption" aria-label="搜索">
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main class="grid" id="grid"></main>
+<p class="foot">库内是其他品牌的帖子，只作内部参考：借场景、结构和语气，不照搬功效说法，不点名竞品。新增条目方法见 UPDATE.md。</p>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <button class="step prev" id="stepPrev" aria-label="上一条">‹</button>
+  <article class="detail" id="detail"></article>
+  <button class="step next" id="stepNext" aria-label="下一条">›</button>
+</div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
