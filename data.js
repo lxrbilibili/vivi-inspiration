@@ -4,6 +4,7 @@ window.LIBRARY_DATA = {
   "categories": [
     "圣诞与节日",
     "轮播结构",
+    "视频",
     "产品构图与背景",
     "产品动态与卡点",
     "饮品与冲泡",
@@ -19,7 +20,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-18",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhG8OrwAMK1/",
@@ -47,7 +49,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-21",
       "dateNote": null,
       "categories": [
-        "口播与生活场景"
+        "口播与生活场景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhOe1-PB6sN/",
@@ -73,7 +76,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-16",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhBoGajhApd/",
@@ -99,7 +103,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-22",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhQyh81MyhT/",
@@ -258,7 +263,8 @@ window.LIBRARY_DATA = {
       "date": "2026-11-25",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DgLSySzKrxf/",
@@ -319,7 +325,8 @@ window.LIBRARY_DATA = {
       "date": "2026-11-13",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DfsVCJ5vEZi/",
@@ -345,7 +352,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-22",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhOt0basg8_/",
@@ -371,7 +379,8 @@ window.LIBRARY_DATA = {
       "date": "2026-10-07",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DeL2ZTDke7Z/",
@@ -397,7 +406,8 @@ window.LIBRARY_DATA = {
       "date": "2026-11-17",
       "dateNote": null,
       "categories": [
-        "口播与生活场景"
+        "口播与生活场景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/Df2XVyfBo_6/",
@@ -423,7 +433,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-22",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhPj3X9C6xN/",
@@ -449,7 +460,8 @@ window.LIBRARY_DATA = {
       "date": "2026-11-16",
       "dateNote": null,
       "categories": [
-        "饮品与冲泡"
+        "饮品与冲泡",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DfzpGL8xliy/",
@@ -475,7 +487,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-22",
       "dateNote": null,
       "categories": [
-        "饮品与冲泡"
+        "饮品与冲泡",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhQAb_jBbGl/",
@@ -501,7 +514,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-18",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhGreMlTr5d/",
@@ -527,7 +541,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-07",
       "dateNote": null,
       "categories": [
-        "口播与生活场景"
+        "口播与生活场景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DgpxOlBx5V_/",
@@ -556,7 +571,8 @@ window.LIBRARY_DATA = {
       "date": "2026-11-24",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DgI0f4WM9fq/",
@@ -582,7 +598,8 @@ window.LIBRARY_DATA = {
       "date": "2026-10-06",
       "dateNote": null,
       "categories": [
-        "口播与生活场景"
+        "口播与生活场景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DeKXhiJv3pd/",
@@ -674,7 +691,8 @@ window.LIBRARY_DATA = {
       "date": "2026-07-01",
       "dateNote": null,
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DaPwKX1q06W/",
@@ -702,7 +720,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-02",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DgdN9Lap3pN/",
@@ -759,7 +778,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-21",
       "dateNote": null,
       "categories": [
-        "圣诞与节日"
+        "圣诞与节日",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DhOqRNpAhKE/",
@@ -785,7 +805,8 @@ window.LIBRARY_DATA = {
       "date": "2026-10-14",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DeeBkbtPenH/",
@@ -811,7 +832,8 @@ window.LIBRARY_DATA = {
       "date": "2026-10-20",
       "dateNote": null,
       "categories": [
-        "饮品与冲泡"
+        "饮品与冲泡",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DetrhlOsFYF/",
@@ -837,7 +859,8 @@ window.LIBRARY_DATA = {
       "date": "2026-11-10",
       "dateNote": null,
       "categories": [
-        "口播与生活场景"
+        "口播与生活场景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DfjmzF1suWa/",
@@ -925,7 +948,8 @@ window.LIBRARY_DATA = {
       "date": "2026-10-13",
       "dateNote": null,
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DedCW5Tihjn/",
@@ -984,7 +1008,8 @@ window.LIBRARY_DATA = {
       "date": "2026-03-11",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DVv_ZpvCJbT/",
@@ -1010,7 +1035,8 @@ window.LIBRARY_DATA = {
       "date": "2023-03-09",
       "dateNote": null,
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/CplWeYfpP8M/",
@@ -1039,7 +1065,8 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品构图与背景",
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/Dejtda2ywyN/",
@@ -1374,7 +1401,8 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品动态与卡点",
-        "饮品与冲泡"
+        "饮品与冲泡",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DEfmAWAynUP/",
@@ -1402,7 +1430,8 @@ window.LIBRARY_DATA = {
       "date": "2022-05-05",
       "dateNote": null,
       "categories": [
-        "产品动态与卡点"
+        "产品动态与卡点",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/CdL_wk2D9wq/",
@@ -1430,7 +1459,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-08",
       "dateNote": null,
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "视频"
       ],
       "type": "video",
       "url": "https://www.instagram.com/reel/DgtLVZeyYCA/",
