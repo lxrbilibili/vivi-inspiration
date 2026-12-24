@@ -3,7 +3,7 @@ window.LIBRARY_DATA = {
   "updated": "2026-12-23",
   "categories": [
     "圣诞与节日",
-    "轮播结构",
+    "图片",
     "视频",
     "产品构图与背景",
     "产品动态与卡点",
@@ -130,7 +130,7 @@ window.LIBRARY_DATA = {
       "date": "2026-12-08",
       "dateNote": null,
       "categories": [
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/Dgsff4sF1if/",
@@ -163,7 +163,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-10",
       "dateNote": null,
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "图片"
       ],
       "type": "image",
       "url": "https://www.instagram.com/p/DgxpAG8oUmY/",
@@ -191,7 +192,8 @@ window.LIBRARY_DATA = {
       "date": null,
       "dateNote": "保存的资料里没有日期，公开嵌入页也没有显示日期。",
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/Dgid0m-E2yX/",
@@ -227,7 +229,7 @@ window.LIBRARY_DATA = {
       "date": null,
       "dateNote": "保存的资料里没有日期，公开嵌入页也没有显示日期。",
       "categories": [
-        "轮播结构",
+        "图片",
         "圣诞与节日"
       ],
       "type": "carousel",
@@ -291,7 +293,7 @@ window.LIBRARY_DATA = {
       "dateNote": "保存的资料里没有日期，公开嵌入页也没有显示日期。",
       "categories": [
         "圣诞与节日",
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DgF3jIjlybs/",
@@ -628,7 +630,7 @@ window.LIBRARY_DATA = {
       "date": "2026-10-05",
       "dateNote": null,
       "categories": [
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DeIIKjKCSTA/",
@@ -657,7 +659,7 @@ window.LIBRARY_DATA = {
       "date": "2026-12-13",
       "dateNote": null,
       "categories": [
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/Dg5AmBGFgRC/",
@@ -750,7 +752,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-09",
       "dateNote": "发布日期由帖子编号推算，为 UTC 日期。",
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "图片"
       ],
       "type": "image",
       "url": "https://www.instagram.com/p/DgvsmNOTkvL/",
@@ -887,7 +890,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "圣诞与节日",
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/Dg00PoGkV5E/",
@@ -916,7 +919,7 @@ window.LIBRARY_DATA = {
       "date": "2026-06-04",
       "dateNote": null,
       "categories": [
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DZJW2esjrtp/",
@@ -977,7 +980,7 @@ window.LIBRARY_DATA = {
       "date": "2025-12-30",
       "dateNote": null,
       "categories": [
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DS5cczDEfzY/",
@@ -1092,7 +1095,8 @@ window.LIBRARY_DATA = {
       "date": null,
       "dateNote": "公开页面没有给出发布日期。",
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "图片"
       ],
       "type": "image",
       "url": "https://www.instagram.com/p/C18hLiUu_CV/",
@@ -1120,7 +1124,8 @@ window.LIBRARY_DATA = {
       "date": "2026-12-18",
       "dateNote": "这条是单图，yt-dlp 取不到发布日期。日期按帖子编号（媒体 ID）里的时间戳推算，推出的日期和另外五条有 yt-dlp 日期的 Viome 帖子完全一致。",
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "图片"
       ],
       "type": "image",
       "url": "https://www.instagram.com/p/DhGQU_JFAAE/",
@@ -1148,7 +1153,7 @@ window.LIBRARY_DATA = {
       "date": "2026-11-21",
       "dateNote": null,
       "categories": [
-        "轮播结构",
+        "图片",
         "产品构图与背景"
       ],
       "type": "carousel",
@@ -1181,7 +1186,7 @@ window.LIBRARY_DATA = {
       "date": "2026-11-24",
       "dateNote": null,
       "categories": [
-        "轮播结构",
+        "图片",
         "产品构图与背景"
       ],
       "type": "carousel",
@@ -1214,7 +1219,8 @@ window.LIBRARY_DATA = {
       "date": "2026-09-19",
       "dateNote": "这条是单图，yt-dlp 取不到发布日期。日期按帖子编号（媒体 ID）里的时间戳推算，推出的日期和另外五条有 yt-dlp 日期的 Viome 帖子完全一致。",
       "categories": [
-        "人物与身体画面"
+        "人物与身体画面",
+        "图片"
       ],
       "type": "image",
       "url": "https://www.instagram.com/p/Ddem3jbmNre/",
@@ -1243,7 +1249,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "人物与身体画面",
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DdUXBzRlUdT/",
@@ -1276,7 +1282,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "人物与身体画面",
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DdHHYOWFbmm/",
@@ -1308,7 +1314,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "人物与身体画面",
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DcjEKiKG1PS/",
@@ -1341,7 +1347,8 @@ window.LIBRARY_DATA = {
       "date": "2026-08-05",
       "dateNote": "这条是单图，yt-dlp 取不到发布日期。日期按帖子编号（媒体 ID）里的时间戳推算，推出的日期和另外五条有 yt-dlp 日期的 Viome 帖子完全一致。",
       "categories": [
-        "产品构图与背景"
+        "产品构图与背景",
+        "图片"
       ],
       "type": "image",
       "url": "https://www.instagram.com/p/DbqamA0jC80/",
@@ -1369,7 +1376,7 @@ window.LIBRARY_DATA = {
       "date": "2026-04-04",
       "dateNote": null,
       "categories": [
-        "轮播结构"
+        "图片"
       ],
       "type": "carousel",
       "url": "https://www.instagram.com/p/DWtRJbMFKVU/",
