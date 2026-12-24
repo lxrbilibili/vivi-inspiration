@@ -411,7 +411,6 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "口播与生活场景",
-        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -425,7 +424,7 @@ window.LIBRARY_DATA = {
       "caption": "CREATINE YOU CAN CHEW 🍧💪 Meet our new Creatine Chews, with a full 5g serving of clinically researched creatine monohydrate in just 2 delicious chews. An easy, anytime way to support muscle growth, strength, exercise performance and recovery, while also helping support brain health. **^‡\n\nWhat’s inside:\n🍧 5g Creatine Monohydrate per serving\n🍧 0g sugar\n🍧 No artificial colors or flavors\n\nAvailable in Rainbow Sherbet 🌈 + Orange Swirl 🍊. Which flavor are you trying first? 👀 Shop now at the link in bio!\n\n**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n^In combination with resistance exercise",
       "captionNote": null,
       "visual": "糖果质感字 “Chew Your Creatine”，软糖特写和新品罐。",
-      "use": "新品质感画面，之后可用。不是圣诞。\n【实拍镜头参考】可借镜头：产品包装正面、实际剂型的近距离质感特写。只借近景与切换，不照搬软糖形态或功效。",
+      "use": "新品质感画面，之后可用。不是圣诞。",
       "caution": null,
       "extra": null,
       "transcript": null
