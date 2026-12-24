@@ -1,10 +1,11 @@
 window.LIBRARY_DATA = {
   "library": "VIVI Youth 海外社媒灵感库",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "categories": [
     "圣诞与节日",
     "图片",
     "视频",
+    "实拍镜头参考",
     "产品构图与背景",
     "产品动态与卡点",
     "饮品与冲泡",
@@ -382,6 +383,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "圣诞与节日",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -395,7 +397,7 @@ window.LIBRARY_DATA = {
       "caption": "Last call for a little extra RIMAN 👀\n\nBeen waiting to restock your favourites? Had something new on your wishlist? Now’s the time the order with your RIMAN Planner.\n\nWith our ‘Indulge More. Glow More’ Spend & Save promotion, you can:\n\n✨ Spend £189-£249 / €225-€289 to receive 1 free item.\n✨ Spend £250 / €290 and over to receive 2 free items.\n\nChoose from our Calming Balance Gel, Moisture Layer Sun Protector SPF, Cleansing Powder Wash, Botalab Shampoo or Botalab Conditioner.\n\nSkincare or haircare - you choose your treats, but not for much longer. Shop your RIMAN favourites and unlock your FREE gifts before midnight tonight.",
       "captionNote": null,
       "visual": "从礼品袋口往里看，依次拿出产品。",
-      "use": "礼品袋视角可参考。促销截止口吻不借。",
+      "use": "礼品袋视角可参考。促销截止口吻不借。\n【实拍镜头参考】可借镜头：固定相机对准袋口，单手依次拿出产品。礼品袋即可，节日包装可换成普通购物袋；不需全身入镜。",
       "caution": null,
       "extra": null,
       "transcript": null
@@ -409,6 +411,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "口播与生活场景",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -422,7 +425,7 @@ window.LIBRARY_DATA = {
       "caption": "CREATINE YOU CAN CHEW 🍧💪 Meet our new Creatine Chews, with a full 5g serving of clinically researched creatine monohydrate in just 2 delicious chews. An easy, anytime way to support muscle growth, strength, exercise performance and recovery, while also helping support brain health. **^‡\n\nWhat’s inside:\n🍧 5g Creatine Monohydrate per serving\n🍧 0g sugar\n🍧 No artificial colors or flavors\n\nAvailable in Rainbow Sherbet 🌈 + Orange Swirl 🍊. Which flavor are you trying first? 👀 Shop now at the link in bio!\n\n**These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n^In combination with resistance exercise",
       "captionNote": null,
       "visual": "糖果质感字 “Chew Your Creatine”，软糖特写和新品罐。",
-      "use": "新品质感画面，之后可用。不是圣诞。",
+      "use": "新品质感画面，之后可用。不是圣诞。\n【实拍镜头参考】可借镜头：产品包装正面、实际剂型的近距离质感特写。只借近景与切换，不照搬软糖形态或功效。",
       "caution": null,
       "extra": null,
       "transcript": null
@@ -436,6 +439,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品动态与卡点",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -449,7 +453,7 @@ window.LIBRARY_DATA = {
       "caption": "the love trend, but make it @gisou 🍯🤎\n\nspelling it out with my honey favorites because this is truly love at first shine ✨\n\ngisou honey hair care, gisou lip oil, honey infused hair oil, hair perfume, ugc creator, beauty content creator, los angeles creator, usa content creator\n#viralreel #trend #viraltrend #haircare #usacontentcreator ugccreator losangelescreator beautycreator",
       "captionNote": null,
       "visual": "约 17 秒，俯拍。鹿纹毛毯上，画面先叠白色衬线大字 L、O、V、E，竖着排。手依次把产品摆成每个字母：两瓶护发油摆成 L，圆罐当 O，两瓶斜放成 V，唇油摆成 E。最后字幕消失，产品本身拼出 LOVE。",
-      "use": "Sherry 2026-12-23：VIVI Youth 可以代替其中的 V。\n之后可用的拼字画面。不是圣诞树场景。",
+      "use": "Sherry 2026-12-23：VIVI Youth 可以代替其中的 V。\n之后可用的拼字画面。不是圣诞树场景。\n【实拍镜头参考】可借镜头：固定俯拍，手把产品一件件摆出字母或图形。用单色纸／布做背景，保持相机与产品尺度一致。",
       "caution": null,
       "extra": null,
       "transcript": null
@@ -463,6 +467,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "饮品与冲泡",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -476,7 +481,7 @@ window.LIBRARY_DATA = {
       "caption": "never met a cute mug or cozy knit i didn’t like\n\nfollow along for outfits, coffee spots, visual diaries and little glimpses of life in amsterdam ☕️",
       "captionNote": null,
       "visual": "约 8 秒。同一只玻璃壶把深色咖啡倒进不同的杯子，画面字依次是 Monday 到 Sunday。杯子和毛衣颜色每天不同：奶油毛衣配黑白斑点杯、粉毛衣配粉纹杯、燕麦色配深棕杯、蓝毛衣配钢杯、灰毛衣配蓝釉杯、红衣配白纹杯、蓝毛衣配蓝斑点杯。",
-      "use": "Sherry 2026-12-23：这个形式可以做成胶原蛋白益生菌条装的不同冲泡 recipe。",
+      "use": "Sherry 2026-12-23：这个形式可以做成胶原蛋白益生菌条装的不同冲泡 recipe。\n【实拍镜头参考】可借镜头：固定机位，同一容器倒入不同杯子，靠匹配动作切换。杯子与背景可重复使用；具体冲泡方式按产品标签核对。",
       "caution": "胶原蛋白益生菌条装不能用滚烫热咖啡或沸水。已核对的喝法是冰咖啡、冰抹茶、smoothie、酸奶、隔夜燕麦，或先用常温/35–40°C 温水化开。",
       "extra": null,
       "transcript": null
@@ -694,6 +699,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品构图与背景",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -709,7 +715,7 @@ window.LIBRARY_DATA = {
       "caption": "Еще одна идея, как можно эффектно покидать товар.\nОчень подходит продуктам, у которых есть состав, запах, материал, состояние \"до финального\", любая ассоциация.\n\nПервое падение - ассоциация, как тут персик.\n\nВторое- товар в обратной перемотке.\n\nПридумываю для тебя универсальные визуальные идеи, которые поднимают удержание и просмотры и приводят подписчиков. Забирай и адаптируй под себя.\n\nИдеи для риллс, продукта, товара, косметика, игрушки, украшения, бижутерия, мыло, свечи, аксессуары, хендмейд, шаблон визуальный для съёмки как снять красивый рилс удержание идеи для блога продвижение просмотры монтаж съемка продвижение smm соцсети вовлечение подписчики",
       "captionNote": "Sherry 2026-12-23 补发了这条的原帖链接。",
       "visual": "约 14 秒。开头是拍摄现场：粉色瓶子立在粉色弧形台面上，作者在旁边摆拍。成片里，先是几颗扁桃花叠着落在浅粉色弧面上，字幕说这是和产品的联想；随后画面换成同一构图，粉色瓶子立在弧面上，背景是一整面灰蓝色墙，字幕说这里是产品本身。瓶子是别的品牌。",
-      "use": "Sherry 2026-12-23：这个背景也可以参考。\n之后可用的背景。可参考灰蓝墙面配浅粉弧形台面的双色搭配，以及产品独自立在弧面上的简洁构图。瓶子是别的品牌，不能出现在我们的画面里。\nSherry 2026-12-23 补充：参考这个构图，颜色可以根据我们自己的产品来。构图保留：产品独自立在前景弧形台面上，后面一整面纯色墙，没有其他道具。墙面和弧面的颜色按所用产品的包装色来配，不照搬参考图的粉色和灰蓝。",
+      "use": "Sherry 2026-12-23：这个背景也可以参考。\n之后可用的背景。可参考灰蓝墙面配浅粉弧形台面的双色搭配，以及产品独自立在弧面上的简洁构图。瓶子是别的品牌，不能出现在我们的画面里。\nSherry 2026-12-23 补充：参考这个构图，颜色可以根据我们自己的产品来。构图保留：产品独自立在前景弧形台面上，后面一整面纯色墙，没有其他道具。墙面和弧面的颜色按所用产品的包装色来配，不照搬参考图的粉色和灰蓝。\n【实拍镜头参考】可借镜头：单瓶立在素色台面或弧形纸板前，正面与侧面各拍一个干净近景。颜色随包装调整，不需完整场景。",
       "caution": null,
       "extra": "来源：Sherry 2026-12-23 先发了截图，后来补发原帖链接 https://www.instagram.com/reel/DaPwKX1q06W/ 。截图是成片里瓶子立在弧面上的那一帧。",
       "transcript": null
@@ -723,6 +729,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品动态与卡点",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -736,7 +743,7 @@ window.LIBRARY_DATA = {
       "caption": "I’ve been getting a lot of questions about this manifest grip effect 🔥✊🏽, so here’s the full step-by-step  breakdown 🧡\n\nSave this tutorial and try it for your next creative video! 👇🏽\n\nStack: Record Clips → Trim Mid Movement → Move Clip → Trim Mid Movement → Duplicate → Move Clip → Repeat\n\nTools: your Phone, Edits\n\nJust try it out. It’s worth it!\n\nVideo inspiration by: @ugc_bysabi\n\n#tutorial #creativity #effect",
       "captionNote": null,
       "visual": "约 61 秒，账号 Enrique Beli。开头约 6 秒是成品效果：一只手转手腕，手里的产品换成下一件，中间会经过空手。画面是教程分屏，右侧小窗依次出现粉色瓶、紫色护发素、白色喷雾、粉底瓶、罐子等。后面是讲解和手机剪辑步骤。",
-      "use": "Sherry 2026-12-23：这个可以做产品卡点。\n之后做产品卡点。手腕一转，手里换成下一款 VIVI Youth 产品。包装必须是真实原样。",
+      "use": "Sherry 2026-12-23：这个可以做产品卡点。\n之后做产品卡点。手腕一转，手里换成下一款 VIVI Youth 产品。包装必须是真实原样。\n【实拍镜头参考】可借镜头：单手转腕，固定相机位置与手部动作，分次拍摄不同产品，再匹配切换；不依赖外景或露脸。",
       "caution": null,
       "extra": null,
       "transcript": {
@@ -863,6 +870,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "口播与生活场景",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -876,7 +884,7 @@ window.LIBRARY_DATA = {
       "caption": "Morning .. 🖤",
       "captionNote": null,
       "visual": "约 10 秒。白色床单上放一只深色托盘。先出现 Morning，再变成 Morning routine，然后倒咖啡。后面同一只托盘依次换成 body care、skincare、makeup 和 accessories，每一步只换托盘里的东西，中间一行小字。",
-      "use": "Sherry 2026-12-23：好多 KOL 在发这种 morning routine。可以考虑做成 wellness routine 或 health routine，因为我们不好放其他品类；也可以做成胶原蛋白益生菌条装的酸奶碗 routine。",
+      "use": "Sherry 2026-12-23：好多 KOL 在发这种 morning routine。可以考虑做成 wellness routine 或 health routine，因为我们不好放其他品类；也可以做成胶原蛋白益生菌条装的酸奶碗 routine。\n【实拍镜头参考】可借镜头：俯拍同一个托盘，在不同镜头中更换实际产品、杯子或碗，动作保持一致。把床景简化成浅色台面。",
       "caution": "参考里的护肤、彩妆和配饰不是我们的品类，换成我们自己的产品和日常道具。若做成酸奶碗，资料里写过胶原蛋白益生菌条装可以拌进酸奶。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DfjmzF1suWa/ ，并要求存进灵感库。",
       "transcript": null
@@ -1039,6 +1047,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品构图与背景",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -1054,7 +1063,7 @@ window.LIBRARY_DATA = {
       "caption": "Struggling with vaginal infections? Tap the link in bio for the solution 🫶\n\nSay hello to a healthy and happy V(agina) and goodbye to unwanted odors, itching, and pH imbalances 👋\n\nIf you’re struggling with vaginal discharge, odor or any other unwanted symptoms of vaginal infections we know how frustrating it can be. That’s why we created Happy V Prebiotic + Probiotic 😊.\n\nProbiotics and Prebiotics on their own have incredible benefits, but it’s combining this duo together that can lead to even greater results.\n\nNow run don’t walk to our link in bio and add our Prebiotic + Probiotic to 🛒\n\n#HappyV #dietarysupplements #probiotics\n#prebiotic #naturalprobiotics #probioticsupplements\n#prebiotics #prebioticsupport #vaginalhealthmatters\n#probioticsupport #womenshealth #womenswellness #vaginalhealth #vaginalcare #guthealthy #femalehealth #bacterialvaginosis #yeastinfection #urinarytractinfection #réelsexplore",
       "captionNote": null,
       "visual": "封面是粉色背景：一只涂着浅蓝色指甲的手捏着一粒白色胶囊，悬在打开的白色产品瓶上方，瓶下是装满胶囊的透明亚克力盒。封面上没有字。视频约 14 秒，画面不是这张封面，而是浅灰台面。开头一只手拿着蓝白瓶子，字幕 “Struggling with chronic vaginal infections?”。接着瓶子躺在水杯旁，字幕列出 benefits。随后手转动瓶子展示成分表，字幕讲 8 种临床研究成分。后面叠出评论截图 “Has helped 100,000+ women find relief”。结尾字幕 “To learn more go to HappyV.com”。",
-      "use": "Sherry 2026-12-23：这个也是纯产品展示的，搭配上字幕，但是没有朗读。",
+      "use": "Sherry 2026-12-23：这个也是纯产品展示的，搭配上字幕，但是没有朗读。\n【实拍镜头参考】可借镜头：手拿瓶身、瓶子与水杯同框、旋转到背标、手捏胶囊特写。用纯色背景及桌面拍摄，字幕按实际资料另做。",
       "caution": "封面和视频内容不是同一画面。若参考封面，借的是粉色底、手捏一粒胶囊、产品瓶和透明盒里的胶囊。视频里的感染、异味、瘙痒、BV、酵母感染等说法不能借。对方包装和品牌不能出现在我们的画面里。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/CplWeYfpP8M/ 。",
       "transcript": null
@@ -1069,6 +1078,7 @@ window.LIBRARY_DATA = {
       "categories": [
         "产品构图与背景",
         "产品动态与卡点",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -1082,7 +1092,7 @@ window.LIBRARY_DATA = {
       "caption": "planning your wellness restock? take a look at this pure form pre+probiotic for gut health ✨\n#probiotics\n#guthealth #gutproblems #probioticsforwomen #pureformpreprobiotic\n\n🛒: https://s.shopee.ph/2BFhJzmV1S\n\n🏷️: Pureform Pre Probiotics, Pureform Philippines, pre and probiotics, probiotics for gut health, prebiotics supplement, gut health supplements, digestive wellness, daily wellness routine, wellness essentials Philippines, healthy habits 2026, affordable supplements Philippines, TikTok wellness finds",
       "captionNote": null,
       "visual": "约 10.7 秒，浅灰白背景，柔光。封面是散落的白色胶囊、一只玻璃碗里的胶囊，左边躺着瓶子，上方浅黄字 “Pure Form pre+probiotics”，下面小字 “90 capsules for everyday gut health routine”。视频先特写一堆白色胶囊，标题字叠在上方。接着手把胶囊从瓶口倒出，玻璃碗装满胶囊，旁边是躺着的瓶子，中间有一段左右镜像。然后手指捏着一粒胶囊，手拿着盒子看背面成分表，再打开盒子。随后俯拍瓶口里的胶囊，再回到瓶子和玻璃碗。结尾在白色毛绒垫上摆着盒子和瓶子。画面主要是产品和手，没有口播字幕。",
-      "use": "Sherry 2026-12-23：这个主要是画面参考，也是纯产品展示的。",
+      "use": "Sherry 2026-12-23：这个主要是画面参考，也是纯产品展示的。\n【实拍镜头参考】可借镜头：胶囊近景、开瓶倒出、玻璃碗或掌心、瓶口俯拍、盒子背标与包装展示。用一块浅色台面和柔光即可。",
       "caution": "借浅色台面、胶囊特写、倒出、玻璃碗和手部动作这些画面。对方的瓶子、盒子和品牌字不能出现在我们的画面里，换成我们自己的真实包装。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/Dejtda2ywyN/ 。",
       "transcript": null
@@ -1409,6 +1419,7 @@ window.LIBRARY_DATA = {
       "categories": [
         "产品动态与卡点",
         "饮品与冲泡",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -1424,7 +1435,7 @@ window.LIBRARY_DATA = {
       "caption": "BALANCE FROM WITHIN: Introducing FLO Endocrine Superfood Powder—the first daily drink specifically formulated to support women’s hormonal health needs 🌟 \n\nPacked with maca, rhodiola, artichoke extract, selenium, iodine, and probiotics, FLO Endocrine supports: \n✨ Hormone Balance* \n✨ Weight Management*\n✨ Energy Levels*\n✨ Liver Detoxification* \n✨ Gut Microbiome Health* \n✨ Healthy Stress Response* \n\nReady to feel your best every day? 🫶🏼 SHOP NOW at opositiv.com or find us in Target stores nationwide 💌 link in bio\n\n#hormonehealth #hormonebalance #opositiv #womenshealth #opositivhealth",
       "captionNote": null,
       "visual": "约 15 秒竖屏。开头是白底上三罐红色 FLO 罐子叠放，上方深灰字 “Introducing FLO Endocrine Superfood Powder”。随后是一杯粉色饮品，杯壁有水珠，字幕 “formulated to support women's endocrine health”。接着是深褐色液体特写，字幕 “with science-backed ingredients for:”，再切到粉色粉末表面，依次出现 energy、weight management、stress、gut microbiome 等字。然后粉色饮品特写，字幕 “the glow-up your hormones have been waiting for”。结尾回到红色罐子，最后是白底上的 O Positiv Health 字标。",
-      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。",
+      "use": "Sherry 2026-12-23 发来这条链接，没有写分类说明。\n【实拍镜头参考】可借镜头：包装组合、真实粉末质感、已核对用法的饮品近景，再回到产品正面。无需模特或复杂搭景，不使用对方功效字幕。",
       "caution": "可以借的是新品介绍的画面顺序：产品罐子、冲好的饮品、粉末质感，再用短字幕带出产品。激素平衡、体重管理、肝脏排毒这类说法不能借。对方的红色罐子和品牌字不能出现在我们的画面里。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DEfmAWAynUP/ 。",
       "transcript": null
@@ -1438,6 +1449,7 @@ window.LIBRARY_DATA = {
       "dateNote": null,
       "categories": [
         "产品动态与卡点",
+        "实拍镜头参考",
         "视频"
       ],
       "type": "video",
@@ -1453,7 +1465,7 @@ window.LIBRARY_DATA = {
       "caption": "Does your probiotic include a pre + postbiotic 🤔\n\nSynbiotic+ has all three in one daily capsule for streamlined gut support.* It also features two of the most studied probiotic strains in the world ( BB-12® and LGG®) proven to help support gut health, digestive health, and immune health.*\n\n*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.\n\n#guthealth #gutsupport #probiotic #probiotics #prebiotics #postbiotic #ritual",
       "captionNote": null,
       "visual": "约 16.8 秒竖屏。封面是一只手捏着一粒透明胶囊，胶囊里能看到粉末。上方白色标签写 “Synbiotic+ has all three, in one daily capsule”，胶囊右侧用黄色手绘箭头分别指向 prebiotic、probiotic、postbiotic。视频开头是手拿着浅色瓶子，黄色字幕 “Does your probiotic include a pre + postbiotic?”。接着是封面那一幕。中间有一段圆形画框里的女性对着镜头，字幕 “for streamlined gut support”。然后手拿瓶子，字幕 “with 2 of the most studied probiotic strains in the world”，并标出 BB-12 和 LGG。结尾是掌心里的透明胶囊特写，列出 Gut health、Digestive health、Immune health。",
-      "use": "Sherry 2026-12-23：这个比较是我想要的感觉，除了露脸没法实现。",
+      "use": "Sherry 2026-12-23：这个比较是我想要的感觉，除了露脸没法实现。\n【实拍镜头参考】可借镜头：手持瓶身、一粒真实胶囊微距、箭头标示经核实的信息、手掌与包装特写。允许短暂人物出镜，露脸段也可换成第二个包装角度。",
       "caution": "可以借的是用一粒胶囊特写，再用箭头把里面的成分分开标出来。对方写的是益生元、益生菌和后生元三种。我们的胶原蛋白益生菌条装包装写 7 strains，已核对的是菊粉加 6 个益生菌株，不能照搬三种成分的说法。免疫健康等功效也不能直接搬。对方瓶子和品牌字不能出现在我们的画面里。",
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/CdL_wk2D9wq/ 。",
       "transcript": null
