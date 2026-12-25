@@ -1,6 +1,6 @@
 window.LIBRARY_DATA = {
   "library": "VIVI Youth 海外社媒灵感库",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "categories": [
     "圣诞与节日",
     "图片",
@@ -1498,6 +1498,33 @@ window.LIBRARY_DATA = {
       "extra": "来源：Sherry 2026-12-23 发来链接 https://www.instagram.com/reel/DgtLVZeyYCA/ 。这是合作帖，账号是 paging.dr.dre，内容提到 Ritual。封面和视频第一帧不同。",
       "transcript": null,
       "relatedBrand": "ritual"
+    },
+    {
+      "id": "51",
+      "title": "Arrae 全系列新年 Giveaway｜画面与剪辑节奏",
+      "account": "Arrae",
+      "handle": "arrae",
+      "date": null,
+      "dateNote": "2026-12-25 查阅原帖时显示 1 day ago；精确发布日期未核实。",
+      "categories": [
+        "产品构图与背景",
+        "产品动态与卡点",
+        "圣诞与节日",
+        "视频"
+      ],
+      "type": "video",
+      "url": "https://www.instagram.com/reel/DhTVhxesISd/",
+      "media": {
+        "type": "link",
+        "images": []
+      },
+      "caption": "原帖大意：为庆祝 2026 年结束，Arrae 举办 Best Year Yet Giveaway，赠送一位获奖者全系列产品，强调新年的日常健康习惯。",
+      "captionNote": "原帖活动文案摘要，非逐字引用。",
+      "visual": "原帖画面核对到一帧：手持 Clear Protein+ 外盒，搭配装水的透明玻璃杯和吸管；浅色台面、侧向光线和克制的小字提示，包装和饮品是主要视觉元素。未核对全片逐镜头。",
+      "use": "Sherry 2026-12-25：主要觉得画面比较好，节奏也比较好。参考重点为产品展示的构图、光线、产品与杯具搭配、剪辑节奏；不以抽奖活动机制为参考。节奏评价为 Sherry 的反馈，尚未逐帧拆解。",
+      "caution": "只借鉴画面语言与节奏，不能照搬对方包装、品牌文字、音频、活动承诺或功效文案。是否全片均为可复现的真实拍摄尚未确认，暂不归入实拍镜头参考。",
+      "extra": "仅保留原帖链接，未下载或重新托管视频及音频。点击「打开原帖」查看。",
+      "transcript": null
     }
   ]
 };
